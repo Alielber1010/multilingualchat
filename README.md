@@ -1,3 +1,5 @@
+<img width="1168" height="908" alt="image" src="https://github.com/user-attachments/assets/9cbc6c3d-900d-4a4b-b49f-662d2bdd5dce" />
+
 ## Multilingual Chat - Dev Guide
 
 ### Prerequisites
