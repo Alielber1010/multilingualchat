@@ -1,0 +1,23 @@
+{
+  "name": "translation-service",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node translator.js",
+    "dev": "nodemon translator.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google-cloud/translate": "^9.2.0",
+    "dotenv": "^17.2.1",
+    "kafkajs": "^2.2.4",
+    "multilingual-chat": "file:../.."
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

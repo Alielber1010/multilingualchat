@@ -1,0 +1,18 @@
+{
+  "name": "multilingual-chat",
+  "private": true,
+  "workspaces": [
+    "backend/api-gateway",
+    "backend/shared",
+    "backend/translation-service",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:api": "npm --prefix backend/api-gateway run dev",
+    "dev:translator": "npm --prefix backend/translation-service run dev",
+    "dev:processor": "npm --prefix backend/shared run dev",
+    "dev:frontend": "npm --prefix frontend start",
+    "docker:up": "docker compose -f backend/docker-compose.yml up -d",
+    "docker:down": "docker compose -f backend/docker-compose.yml down"
+  }
+}

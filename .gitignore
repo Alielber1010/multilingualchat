@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+coverage/
+*.log
+
+# Env/secrets
+.env
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Frontend build (CRA)
+frontend/build/
+
+# Misc caches
+.cache/
